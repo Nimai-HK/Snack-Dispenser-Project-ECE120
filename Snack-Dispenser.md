@@ -14,7 +14,7 @@ The touch sensor controls two operating modes:
 | Next tap during loading | Close the flap and exit loading mode |
 | Following tap | Begin a new tap sequence |
 
-**Normal mode:** The servo opens the flap to **160°**, holds it for **2 seconds**, then returns to **0°**. The IR sensor checks the flap before this cycle begins.
+**Normal mode:** The servo opens the flap to **160°**, holds it for **5 seconds**, then returns to **0°**. The IR sensor checks the flap before this cycle begins.
 
 **Loading mode:** The servo opens to **160°** and remains there until another tap closes it. The IR check is skipped in loading mode.
 
@@ -114,7 +114,7 @@ Code used for this project is present in the linked file.
 | `waitForNextTap(0)` | Waits indefinitely for the tap that exits loading mode |
 | `dispenserServo.write(160)` | Commands the open position |
 | `dispenserServo.write(0)` | Commands the closed position |
-| `delay(2000)` | Keeps the flap open for 2 seconds in normal mode |
+| `delay(5000)` | Keeps the flap open for 5 seconds in normal mode |
 
 ## 8. Testing
 
