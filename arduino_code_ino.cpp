@@ -143,8 +143,8 @@ void loop() {
         // Opening the flap by rotating the servo to 160 degrees
         dispenserServo.write(openAngle);
 
-        // Keeping the flap open for 2 seconds
-        delay(2000);
+        // Keeping the flap open for 5 seconds
+        delay(5000);
 
         // Rotating the servo back to 0 degrees to close the flap
         dispenserServo.write(closedAngle);
